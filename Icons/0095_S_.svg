@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0095_S_</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="135.636393%" y1="-32.5561523%" x2="-47.5708008%" y2="130.480957%" id="linearGradient-2">
+            <stop stop-color="#6FA2EC" offset="0%"></stop>
+            <stop stop-color="#5C90DF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-19.3774414%" y1="120.422363%" x2="120.336914%" y2="-19.6240234%" id="linearGradient-3">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#83B3F9" offset="0%"></stop>
+            <stop stop-color="#5084D6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="50%" y2="87.6154119%" id="linearGradient-6">
+            <stop stop-color="#6D9FEB" offset="0%"></stop>
+            <stop stop-color="#6B9EEA" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3866.000000, -2057.000000)">
+            <g id="0095_S_" transform="translate(3866.000000, 2057.000000)">
+                <path d="M2,20 L46,20 L46,32 L2,32 L2,20 Z M8,28 C9.1045695,28 10,27.1045695 10,26 C10,24.8954305 9.1045695,24 8,24 C6.8954305,24 6,24.8954305 6,26 C6,27.1045695 6.8954305,28 8,28 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.45"></path>
+                <rect id="Rectangle-8-Copy-10" fill="url(#linearGradient-1)" opacity="0.45" x="2" y="34" width="44" height="12"></rect>
+                <circle id="Oval-8-Copy-12" fill="url(#linearGradient-2)" cx="15" cy="26" r="2"></circle>
+                <circle id="Oval-8-Copy-19" fill="url(#linearGradient-3)" cx="15" cy="40" r="2"></circle>
+                <circle id="Oval-8-Copy-20" fill="url(#linearGradient-2)" cx="8" cy="40" r="2"></circle>
+                <polygon id="Polygon-3" fill="url(#linearGradient-4)" opacity="0.45" style="mix-blend-mode: multiply;" points="25 0 32 4.25 32 12.75 25 17 18 12.75 18 4.25"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-5)" points="25 16.9564091 25 8.5 32 4.25 32 12.75 25.0710678 17"></polygon>
+                <polygon id="Polygon-3" fill="url(#linearGradient-4)" opacity="0.45" style="mix-blend-mode: multiply;" points="41 0 48 4.25 48 12.75 41 17 34 12.75 34 4.25"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-5)" points="41 16.9564091 41 8.5 48 4.25 48 12.75 41.0710678 17"></polygon>
+                <polygon id="Polygon-3" fill="url(#linearGradient-4)" opacity="0.45" style="mix-blend-mode: multiply;" points="33 14 40 18.25 40 26.75 33 31 26 26.75 26 18.25"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-6)" points="40 20 40 26.75 33 31 26 26.75 26 20 40 20"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" points="33 30.9564091 33 22.5 40 18.25 40 26.75 33.0710678 31"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

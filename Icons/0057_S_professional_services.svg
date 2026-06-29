@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0057_S_professional_services</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="42.3693836%" y1="113.690965%" x2="42.369385%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="26.2191463%" y1="0%" x2="100%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#5B92E5" offset="0%"></stop>
+            <stop stop-color="#457BD3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="116.152886%" y1="109.487059%" x2="-6.78047328%" y2="29.1758974%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-75.3112212%" y1="140.930613%" x2="40.7443794%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2322.000000, -1666.000000)">
+            <g id="0057_S_professional_services" transform="translate(2322.000000, 1666.000000)">
+                <path d="M23.7720871,22.3470869 L20.2720871,22.3470869 L22.2435145,27.5527597 L20.7720871,30.3391559 L20.7720871,43.8470869 C20.7720871,47.1607954 22.4583786,49.8470869 25.7720871,49.8470869 C29.0857956,49.8470869 30.7720871,47.1607954 30.7720871,43.8470869 L30.7720871,30.3413354 L29.146168,27.473006 L31.2720871,22.3470869 L27.7720871,22.3470869 L27.7720871,2.84708691 L26.7720871,-1.65291309 L24.7720871,-1.65291309 L23.7720871,2.84708691 L23.7720871,22.3470869 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.5" transform="translate(25.772087, 24.097087) rotate(45.000000) translate(-25.772087, -24.097087) "></path>
+                <polygon id="Combined-Shape-Copy" fill="url(#linearGradient-2)" transform="translate(42.389096, 7.480078) rotate(45.000000) translate(-42.389096, -7.480078) " points="44.3890965 9.73007755 43.3890965 5.23007755 41.3890965 5.23007755 40.3890965 9.73007755"></polygon>
+                <path d="M4.40802289,6.81441153 L8.46891109,13.8480762 L13,14.6961524 L14.5310889,10.3480762 L10.8709015,4.00844562 C15.1169993,4.20221916 18.5,7.7060385 18.5,12 C18.5,12.7166373 18.405771,13.4112663 18.229027,14.0721728 L40.7842712,36.627417 C42.3463684,38.1895142 42.3463684,40.7221741 40.7842712,42.2842712 C39.2221741,43.8463684 36.6895142,43.8463684 35.127417,42.2842712 L12.5721728,19.729027 C11.9112663,19.905771 11.2166373,20 10.5,20 C6.081722,20 2.5,16.418278 2.5,12 C2.5,10.0215769 3.21816486,8.21089018 4.40802289,6.81441153 Z M38,41 C38.8284271,41 39.5,40.3284271 39.5,39.5 C39.5,38.6715729 38.8284271,38 38,38 C37.1715729,38 36.5,38.6715729 36.5,39.5 C36.5,40.3284271 37.1715729,41 38,41 Z" id="Combined-Shape" fill="url(#linearGradient-3)" opacity="0.55"></path>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-4)" points="25.5988006 21.4419463 28.4272277 24.2703734 28.4237375 24.2738636 30.8986113 26.7487373 25.7707873 28.8700577 24.8922706 32.0479713 17.820626 24.9774802 17.8227439 24.9753623 20.8334798 24.0455389 23.1204367 18.9705627 25.5953104 21.4454365 25.5988006 21.4419463"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

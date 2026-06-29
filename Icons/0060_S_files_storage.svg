@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0060_S_files_storage</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#90BDFD" offset="0%"></stop>
+            <stop stop-color="#5488D7" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-36.0541802%" y1="0%" x2="100%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#4A80DD" offset="0%"></stop>
+            <stop stop-color="#4176D5" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-28.2545284%" y1="120.70638%" x2="100%" y2="15.3085943%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2322.000000, -2253.000000)">
+            <g id="0060_S_files_storage" transform="translate(2322.000000, 2253.000000)">
+                <polygon id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.45" points="36 7.0368042 36 29 5 29 5 4 17 4 20 7"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.4" points="36 29 43.5 11 12.5 11 5 29 36 29"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" opacity="0.45" points="36 11 36 29 5 29 12.5 11"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-4)" opacity="0.4" points="22 39 5 39 5 43 43.5 43 43.5 39 26 39 26 23 22 23"></polygon>
+                <rect id="Rectangle" fill="url(#linearGradient-5)" x="22" y="23" width="4" height="6"></rect>
+                <polygon id="Rectangle-14" fill="url(#linearGradient-6)" points="17 38 31 38 31 44 17 44"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

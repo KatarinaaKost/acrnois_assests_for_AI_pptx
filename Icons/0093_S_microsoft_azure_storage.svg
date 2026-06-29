@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0093_S_microsoft_azure_storage</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="84.0645926%" y1="17.1909877%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="81.64287%" y1="0%" x2="7.53412356%" y2="90.1367187%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="116.271034%" y1="123.779297%" x2="-20.1021635%" y2="-68.218316%" id="linearGradient-3">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="17.1909884%" id="linearGradient-4">
+            <stop stop-color="#6CA1F1" offset="0%"></stop>
+            <stop stop-color="#6399EB" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3866.000000, -1666.000000)">
+            <g id="0093_S_microsoft_azure_storage" transform="translate(3866.000000, 1666.000000)">
+                <path d="M21,3 L34,3 L34,16 L21,16 L21,3 Z M6,3 L19,3 L19,16 L6,16 L6,3 Z M21,18 L34,18 L34,31 L21,31 L21,18 Z M6,18 L19,18 L19,31 L6,31 L6,18 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.550000012" style="mix-blend-mode: multiply;"></path>
+                <path d="M39.085935,33 L39.8564822,33 C42.9735852,33 45.5,35.686 45.5,39 C45.5,42.314 42.9735852,45 39.8564822,45 C21.0205366,44.9999226 11.5683758,44.9999226 11.5,45 C6.25396429,45 2,40.7467143 2,35.5 C2,30.6634783 5.61480846,26.6711231 10.2893315,26.0764336 C11.1093994,23.4256728 13.5798172,21.5 16.5,21.5 C17.9047566,21.5 19.2054331,21.9456199 20.2683804,22.7032106 C22.2835033,20.4315952 25.2245681,19 28.5,19 C34.5751322,19 39.5,23.9248678 39.5,30 C39.5,31.0400238 39.3556657,32.0463364 39.085935,33 Z" id="Combined-Shape-Copy-14" fill="url(#linearGradient-2)" opacity="0.449999988"></path>
+                <path d="M6,27.7533088 C7.24160464,26.8701706 8.70456868,26.278046 10.2893315,26.0764336 C11.1093994,23.4256728 13.5798172,21.5 16.5,21.5 C17.3859009,21.5 18.2304079,21.6772281 19,21.9981633 L19,31 L6,31 L6,27.7533088 Z" id="Combined-Shape" fill="url(#linearGradient-3)"></path>
+                <path d="M21,21.9532038 C22.9648758,20.1210462 25.6015207,19 28.5,19 C30.5035793,19 32.3820465,19.5356686 34,20.4716041 L34,31 L21,31 L21,21.9532038 Z" id="Combined-Shape" fill="url(#linearGradient-4)"></path>
+            </g>
+        </g>
+    </g>
+</svg>

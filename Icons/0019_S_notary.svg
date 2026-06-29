@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0019_S_notary</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="82.5976562%" y1="87.7929688%" x2="0%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="40.9195439%" x2="0%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="116.929408%" y1="115.39661%" x2="0%" y2="27.0271547%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="109.570312%" id="linearGradient-4">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-780.000000, -1274.000000)">
+            <g id="0019_S_notary" transform="translate(780.000000, 1274.000000)">
+                <rect id="Rectangle-38" x="0" y="0" width="48" height="48"></rect>
+                <circle id="Oval-3" fill="url(#linearGradient-1)" opacity="0.5" cx="24" cy="15" r="13"></circle>
+                <polygon id="Rectangle" fill="url(#linearGradient-2)" opacity="0.45" points="17 15 24 15 24 39 17 46"></polygon>
+                <polygon id="Rectangle-2" fill="url(#linearGradient-3)" opacity="0.5" points="24 15 31 15 31 46 24 39"></polygon>
+                <circle id="Oval-3" fill="url(#linearGradient-4)" cx="24" cy="15" r="7"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

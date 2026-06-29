@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0089_S_delivering_superior_reliability</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="-38.9277344%" y1="59.8697917%" x2="100%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="76.6174316%" y2="76.4522059%" id="linearGradient-2">
+            <stop stop-color="#75A8F5" offset="0%"></stop>
+            <stop stop-color="#5486DC" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="151.221596%" y1="-10.0349038%" x2="0%" y2="51.5025931%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="64.0740534%" x2="111.920166%" y2="-8.22085392%" id="linearGradient-4">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3866.000000, -882.000000)">
+            <g id="0089_S_delivering_superior_reliability" transform="translate(3866.000000, 882.000000)">
+                <path d="M24,46 L12.4328885,36.6017219 C9.62836725,34.3230484 8,30.9018968 8,27.2883539 L8,3 L40,3 L40,27.2883539 C40,30.9018968 38.3716328,34.3230484 35.5671115,36.6017219 L24,46 Z" id="Combined-Shape-Copy-9" fill="url(#linearGradient-1)" opacity="0.35"></path>
+                <path d="M24,46 L24,3 L40,3 L40,27.2883539 C40,30.9018968 38.3716328,34.3230484 35.5671115,36.6017219 L24,46 Z" id="Combined-Shape-Copy-10" fill="url(#linearGradient-1)" opacity="0.45"></path>
+                <path d="M33.044741,33.4972659 C34.9144218,31.9781502 36,29.6973825 36,27.2883539 L36,7 L12,7 L12,27.2883539 C12,29.6973825 13.0855782,31.9781502 14.955259,33.4972659 L24,40.846118 L33.044741,33.4972659 Z M24,46 L12.4328885,36.6017219 C9.62836725,34.3230484 8,30.9018968 8,27.2883539 L8,3 L40,3 L40,27.2883539 C40,30.9018968 38.3716328,34.3230484 35.5671115,36.6017219 L24,46 Z" id="Path-Copy" fill="url(#linearGradient-1)" fill-rule="nonzero" opacity="0.299999982"></path>
+                <path d="M24,46 L24,40.846118 L33.044741,33.4972659 C34.9144218,31.9781502 36,29.6973825 36,27.2883539 L36,7 L24,7 L24,3 L40,3 L40,27.2883539 C40,30.9018968 38.3716328,34.3230484 35.5671115,36.6017219 L24,46 Z" id="Combined-Shape" fill="url(#linearGradient-2)"></path>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" opacity="0.519999981" points="46.5 12.3792761 24 30.5 15 23.2449995 15 16.2999413 23.9780284 23.5945249 46.5 5.5"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-4)" fill-rule="nonzero" points="40 17.4565662 24 30.5 24 23.4990897 40 10.5"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

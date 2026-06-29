@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0018_S_end-to-end encryption</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="103.830078%" y1="-5.92900635%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-75.8276367%" y1="-58.1807454%" x2="100%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-780.000000, -1078.000000)">
+            <g id="0018_S_end-to-end-encryption" transform="translate(780.000000, 1078.000000)">
+                <path d="M18,20 L18,16 C18,9.92486775 22.9248678,5 29,5 C35.0751322,5 40,9.92486775 40,16 L40,20 L43,20 L43,42 L15,42 L15,20 L18,20 Z M29,11 C26.2385763,11 24,13.2385763 24,16 L24,20 L34,20 L34,16 C34,13.2385763 31.7614237,11 29,11 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.45"></path>
+                <polygon id="Fill-3-Copy-2" fill="url(#linearGradient-2)" opacity="0.5" transform="translate(16.000000, 31.000000) scale(-1, -1) translate(-16.000000, -31.000000) " points="29 31 21 25 21 28 3 28 3 34 21 34 21 37"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" points="35 31 27 37 27 34 15 34 15 28 27 28 27 25"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

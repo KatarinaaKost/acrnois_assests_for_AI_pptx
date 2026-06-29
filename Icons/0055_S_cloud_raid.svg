@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0055_S_cloud_raid</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="82.4323382%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="82.4323382%" id="linearGradient-2">
+            <stop stop-color="#87B7FB" offset="0%"></stop>
+            <stop stop-color="#4F84D6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-5.43594379%" y1="125.667318%" x2="100%" y2="42.1061198%" id="linearGradient-3">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="118.684896%" y1="-37.1191406%" x2="0%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="35.023329%" id="linearGradient-5">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#5A91E5" offset="0%"></stop>
+            <stop stop-color="#6BA0EF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#528BE1" offset="0%"></stop>
+            <stop stop-color="#5088DF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2322.000000, -1274.000000)">
+            <g id="0055_S_cloud_raid" transform="translate(2322.000000, 1274.000000)">
+                <rect id="Rectangle-17-Copy-5" fill="url(#linearGradient-1)" opacity="0.45" x="3" y="2" width="26" height="16" rx="1"></rect>
+                <path d="M20,25 L44,25 C44.5522847,25 45,25.4477153 45,26 L45,40 C45,40.5522847 44.5522847,41 44,41 L20,41 C19.4477153,41 19,40.5522847 19,40 L19,26 C19,25.4477153 19.4477153,25 20,25 Z" id="Rectangle-17-Copy-7" fill="url(#linearGradient-1)" opacity="0.45"></path>
+                <path d="M29,15 L29,17 C29,17.5522847 28.5522847,18 28,18 L4,18 C3.44771525,18 3,17.5522847 3,17 L3,15 L29,15 Z" id="Combined-Shape" fill="url(#linearGradient-2)"></path>
+                <path d="M45,38 L45,40 C45,40.5522847 44.5522847,41 44,41 L20,41 C19.4477153,41 19,40.5522847 19,40 L19,38 L45,38 Z" id="Combined-Shape-Copy-13" fill="url(#linearGradient-3)"></path>
+                <polygon id="Rectangle-18-Copy-4" fill-opacity="0.55" fill="url(#linearGradient-4)" points="13 18 19 18 20 23 12 23"></polygon>
+                <polygon id="Rectangle-18-Copy-5" fill="url(#linearGradient-4)" opacity="0.55" points="29 41 35 41 36 46 28 46"></polygon>
+                <polygon id="Path-4-Copy-2" fill="url(#linearGradient-5)" fill-rule="nonzero" opacity="0.55" transform="translate(31.000000, 19.000000) scale(1, -1) translate(-31.000000, -19.000000) " points="35 27 23 27 23 31 39 31 39 7 35 7"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" points="29 7 29 11 23 11 23 7"></polygon>
+                <polygon id="Path-4-Copy-3" fill="url(#linearGradient-5)" fill-rule="nonzero" opacity="0.55" transform="translate(14.500000, 28.000000) scale(-1, 1) translate(-14.500000, -28.000000) " points="22 31 3 31 3 35 26 35 26 21 22 21"></polygon>
+                <rect id="Rectangle-14" fill="url(#linearGradient-6)" x="19" y="31" width="7" height="4"></rect>
+                <rect id="Rectangle-14-Copy-3" fill="url(#linearGradient-7)" x="35" y="25" width="4" height="6"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

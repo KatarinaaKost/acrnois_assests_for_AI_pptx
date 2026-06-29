@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0049_S_disaster_recovery_for_any_workload</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="-2.06604004%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-116.833834%" y1="263.512234%" x2="100%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2322.000000, -98.000000)">
+            <g id="0049_S_disaster_recovery_for_any_workload" transform="translate(2322.000000, 98.000000)">
+                <circle id="Oval" fill="url(#linearGradient-1)" opacity="0.45" cx="28" cy="29" r="10"></circle>
+                <rect id="Rectangle-4" fill="url(#linearGradient-1)" opacity="0.45" x="10" y="10" width="17" height="17"></rect>
+                <path d="M18.2000362,27 C19.0619402,22.7539436 22.6141698,19.484827 27,19.0493752 L27,27 L18.2000362,27 Z" id="Combined-Shape" fill="url(#linearGradient-2)"></path>
+                <polygon id="Triangle" fill="url(#linearGradient-1)" opacity="0.5" points="12 2 22 18 2 18"></polygon>
+                <polygon id="Polygon" fill="url(#linearGradient-1)" opacity="0.5" transform="translate(36.000000, 37.500000) rotate(90.000000) translate(-36.000000, -37.500000) " points="36 27.5 44.5 32.5 44.5 42.5 36 47.5 27.5 42.5 27.5 32.5"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

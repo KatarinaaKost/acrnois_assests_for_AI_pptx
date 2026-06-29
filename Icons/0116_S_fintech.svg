@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0116_S_fintech</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="89.3968828%" y1="11.839519%" x2="16.1446744%" y2="84.575911%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="61.4029948%" y1="-20.0895182%" x2="12.3133681%" y2="79.4227431%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="65.9142624%" x2="65.2932378%" y2="11.8395187%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="79.4227421%" x2="0%" y2="79.4227421%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="12.8713697%" y1="8.31201688%" x2="91.0572731%" y2="91.5957373%" id="linearGradient-5">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="0%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-4894.000000, -1470.000000)">
+            <g id="0116_S_fintech" transform="translate(4894.000000, 1470.000000)">
+                <path d="M35.7830647,9.59561494 C36.2680109,10.4893177 36.9564064,11.2565621 37.7861117,11.8352086 L32.6440678,16.9772525 C31.9586665,16.2422053 31.18569,15.5898885 30.3417578,15.0369219 L35.7830647,9.59561494 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.319999993"></path>
+                <circle id="Oval-18" fill="url(#linearGradient-2)" opacity="0.280000001" cx="41.5" cy="6.5" r="6.5"></circle>
+                <circle id="Oval-23" fill="url(#linearGradient-2)" opacity="0.219999999" cx="23.5" cy="25.5" r="15.5"></circle>
+                <path d="M23.5,38 C30.4035594,38 36,32.4035594 36,25.5 C36,18.5964406 30.4035594,13 23.5,13 C16.5964406,13 11,18.5964406 11,25.5 C11,32.4035594 16.5964406,38 23.5,38 Z M23.5,41 C14.9395864,41 8,34.0604136 8,25.5 C8,16.9395864 14.9395864,10 23.5,10 C32.0604136,10 39,16.9395864 39,25.5 C39,34.0604136 32.0604136,41 23.5,41 Z" id="Oval-22-Copy" fill="url(#linearGradient-2)" fill-rule="nonzero" opacity="0.419999987"></path>
+                <path d="M10.1147875,39.5065328 C9.56088497,38.6543743 8.77734934,37.9652235 7.85188998,37.5267897 L13.0369219,32.3417578 C13.5898885,33.18569 14.2422053,33.9586665 14.9772525,34.6440678 L10.1147875,39.5065328 Z" id="Combined-Shape" fill="url(#linearGradient-3)" opacity="0.320000023"></path>
+                <circle id="Oval-19-Copy" fill="url(#linearGradient-2)" opacity="0.480000019" cx="5.5" cy="42.5" r="5.5"></circle>
+                <path d="M41.3368156,27 L35.910925,27 C35.9697399,26.5082046 36,26.0076361 36,25.5 C36,24.9923639 35.9697399,24.4917954 35.910925,24 L41.3368156,24 C41.1208455,24.4546277 41,24.9632014 41,25.5 C41,26.0367986 41.1208455,26.5453723 41.3368156,27 Z" id="Combined-Shape" fill="url(#linearGradient-4)" opacity="0.319999993"></path>
+                <circle id="Oval-21" fill="url(#linearGradient-2)" opacity="0.399999976" cx="44.5" cy="25.5" r="3.5"></circle>
+                <path d="M25.5,24 C27.9852814,24 30,26.0147186 30,28.5 C30,30.9852814 27.9852814,33 25.5,33 L17.5,33 L17.5,30 L25.5,30 C26.3284271,30 27,29.3284271 27,28.5 C27,27.6715729 26.3284271,27 25.5,27 L20.5,27 C18.0147186,27 16,24.9852814 16,22.5 C16,20.0147186 18.0147186,18 20.5,18 L28.5,18 L28.5,21 L20.5,21 C19.6715729,21 19,21.6715729 19,22.5 C19,23.3284271 19.6715729,24 20.5,24 L25.5,24 Z" id="Combined-Shape" fill="url(#linearGradient-2)" fill-rule="nonzero" opacity="0.539999962"></path>
+                <path d="M6.08979701,8.71111735 C7.06044261,8.34448787 7.87107686,7.65189475 8.38817903,6.76685869 L16.6582422,15.0369219 C15.81431,15.5898885 15.0413335,16.2422053 14.3559322,16.9772525 L6.08979701,8.71111735 Z" id="Combined-Shape" fill="url(#linearGradient-5)" opacity="0.319999993"></path>
+                <circle id="Oval-19" fill="url(#linearGradient-2)" opacity="0.319999993" cx="4.5" cy="4.5" r="4.5"></circle>
+                <path d="M24,24 L24,27 L20.5,27 C18.0147186,27 16,24.9852814 16,22.5 C16,20.0147186 18.0147186,18 20.5,18 L29,18 L29,21 L20.5,21 C19.6715729,21 19,21.6715729 19,22.5 C19,23.3284271 19.6715729,24 20.5,24 L24,24 Z" id="Path-Copy-4" fill="#D8D8D8"></path>
+                <path d="M22,27 L22,24 L25.5,24 C27.9852814,24 30,26.0147186 30,28.5 C30,30.9852814 27.9852814,33 25.5,33 L17,33 L17,30 L25.5,30 C26.3284271,30 27,29.3284271 27,28.5 C27,27.6715729 26.3284271,27 25.5,27 L22,27 Z" id="Path-Copy-5" fill="#D8D8D8"></path>
+                <path d="M25.5,27 L20.5,27 C18.0147186,27 16,24.9852814 16,22.5 C16,20.0147186 18.0147186,18 20.5,18 L29,18 L29,21 L20.5,21 C19.6715729,21 19,21.6715729 19,22.5 C19,23.3284271 19.6715729,24 20.5,24 L25.5,24 C27.9852814,24 30,26.0147186 30,28.5 C30,30.9852814 27.9852814,33 25.5,33 L17,33 L17,30 L25.5,30 C26.3284271,30 27,29.3284271 27,28.5 C27,27.6715729 26.3284271,27 25.5,27 Z" id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.539999962"></path>
+                <polygon id="Rectangle-23" fill="url(#linearGradient-2)" opacity="0.45" points="22 15 25 15 25 36 22 36"></polygon>
+                <path d="M22,18 L25,18 L25,21 L22,21 L22,18 Z M22,24 L25,24 L25,27 L22,27 L22,24 Z M22,30 L25,30 L25,33 L22,33 L22,30 Z" id="Combined-Shape" fill="url(#linearGradient-6)"></path>
+            </g>
+        </g>
+    </g>
+</svg>

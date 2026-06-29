@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0023_S_control_recovery</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#7CAFF9" offset="0%"></stop>
+            <stop stop-color="#538CE2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="1.11022302e-14%" id="linearGradient-3">
+            <stop stop-color="#72A6F3" offset="0%"></stop>
+            <stop stop-color="#4D85DC" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#689DED" offset="0%"></stop>
+            <stop stop-color="#467ED7" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="13.8623047%" y1="85.0683594%" x2="171.787109%" y2="-55.3515625%" id="linearGradient-5">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-780.000000, -2057.000000)">
+            <g id="0023_S_control_recovery" transform="translate(780.000000, 2057.000000)">
+                <path d="M7,7 L41,7 L41,41 L7,41 L7,7 Z M33,23 C34.6568542,23 36,21.6568542 36,20 C36,18.3431458 34.6568542,17 33,17 C31.3431458,17 30,18.3431458 30,20 C30,21.6568542 31.3431458,23 33,23 Z M24,33 C25.6568542,33 27,31.6568542 27,30 C27,28.3431458 25.6568542,27 24,27 C22.3431458,27 21,28.3431458 21,30 C21,31.6568542 22.3431458,33 24,33 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.45"></path>
+                <path d="M35,17.7638935 L35,11 L31,11 L31,17.7638935 C31.5307565,17.2888536 32.2316456,17 33,17 C33.7683544,17 34.4692435,17.2888536 35,17.7638935 Z M35,22.2361065 L35,37 L31,37 L31,22.2361065 C31.5307565,22.7111464 32.2316456,23 33,23 C33.7683544,23 34.4692435,22.7111464 35,22.2361065 Z" id="Combined-Shape" fill="url(#linearGradient-2)"></path>
+                <path d="M26,27.7638935 L26,11 L22,11 L22,27.7638935 C22.5307565,27.2888536 23.2316456,27 24,27 C24.7683544,27 25.4692435,27.2888536 26,27.7638935 Z M26,32.2361065 L26,37 L22,37 L22,32.2361065 C22.5307565,32.7111464 23.2316456,33 24,33 C24.7683544,33 25.4692435,32.7111464 26,32.2361065 Z" id="Combined-Shape" fill="url(#linearGradient-3)"></path>
+                <rect id="Rectangle-8-Copy-2" fill="url(#linearGradient-4)" x="13" y="11" width="4" height="26"></rect>
+                <circle id="Oval-4" fill="url(#linearGradient-5)" cx="15" cy="18" r="3"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0113_S_self_driving_cars</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="102.288818%" y1="100%" x2="11.17446%" y2="15.447998%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="2.5037042%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#8DB9F6" offset="0%"></stop>
+            <stop stop-color="#6F9CDE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="85.2323644%" y1="83.1217448%" x2="0%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#91BFFE" offset="0%"></stop>
+            <stop stop-color="#6EA1E8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="82.0402856%" y1="12.2559192%" x2="14.3665389%" y2="86.3138236%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="88.0403646%" y1="33.7022569%" x2="0%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#70A2EE" offset="0%"></stop>
+            <stop stop-color="#5085D8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="67.8710938%" y1="100%" x2="0%" y2="0%" id="linearGradient-6">
+            <stop stop-color="#6C9DE5" offset="0%"></stop>
+            <stop stop-color="#5B8ED9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="68.6928332%" x2="100%" y2="68.6928354%" id="linearGradient-7">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="140.352615%" y1="-48.3300781%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="25.883162%" x2="100%" y2="25.8831629%" id="linearGradient-9">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="70.3744292%" x2="0%" y2="70.3744284%" id="linearGradient-10">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-33.1276634%" y1="122.017045%" x2="77.9785156%" y2="50%" id="linearGradient-11">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="26.3278399%" x2="0%" y2="26.3278395%" id="linearGradient-12">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-4894.000000, -882.000000)">
+            <g id="0113_S_self_driving_cars" transform="translate(4894.000000, 882.000000)">
+                <path d="M48,32 L0,32 L0,24 L2,21 L6,21 L10.3709224,18.6688414 C16.9538836,15.1579288 24.9053632,15.4033004 31.2593213,19.3134285 L34,21 C39.7670898,21.4986979 42.7407227,22.4386774 46,24.0036188 L48,27 L48,32 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.449999988"></path>
+                <path d="M6,21 L10.3709224,18.6688414 C16.9538836,15.1579288 24.9053632,15.4033004 31.2593213,19.3134285 L34,21 L6,21 Z" id="Combined-Shape" fill="url(#linearGradient-2)"></path>
+                <path d="M45.9924613,24 L46,24.0036188 L48,27 L44.1622777,27 C42.8709864,27 41.7245699,26.1737097 41.3162278,24.9486833 L41,24 L45.9924614,24 Z" id="Combined-Shape" fill="url(#linearGradient-3)"></path>
+                <circle id="Oval-18-Copy-2" fill="url(#linearGradient-4)" opacity="0.5" cx="8" cy="32" r="4"></circle>
+                <circle id="Oval-18-Copy-4" fill="url(#linearGradient-4)" opacity="0.5" cx="38" cy="32" r="4"></circle>
+                <path d="M12,32 L4,32 C4,29.790861 5.790861,28 8,28 C10.209139,28 12,29.790861 12,32 Z" id="Combined-Shape" fill="url(#linearGradient-5)"></path>
+                <path d="M42,32 L34,32 C34,29.790861 35.790861,28 38,28 C40.209139,28 42,29.790861 42,32 Z" id="Combined-Shape-Copy-50" fill="url(#linearGradient-5)"></path>
+                <polygon id="Rectangle-36" fill="url(#linearGradient-6)" points="0 24 5 24 3 27 0 27"></polygon>
+                <path d="M9.00750128,5.25787634 C13.1151408,1.96775819 18.3277731,0 24,0 C29.6722269,0 34.8848592,1.96775819 38.9924987,5.25787634 L24,21 L9.00750128,5.25787634 Z" id="Combined-Shape" fill="url(#linearGradient-7)" opacity="0.229999989"></path>
+                <path d="M19.4417907,16.2138803 C22.1287744,16.1101761 24.8276272,16.5223941 27.3849516,17.4458008 L24,21 L19.4417907,16.2138803 Z" id="Combined-Shape" fill="url(#linearGradient-8)"></path>
+                <path d="M16.646119,13.278425 L13.8604976,10.3535225 C16.6913073,8.2467554 20.200056,7 24,7 C27.799944,7 31.3086927,8.2467554 34.1395024,10.3535225 L31.353881,13.278425 C29.2624495,11.8411729 26.729458,11 24,11 C21.270542,11 18.7375505,11.8411729 16.646119,13.278425 Z" id="Combined-Shape" fill="url(#linearGradient-9)" opacity="0.349999994"></path>
+                <path d="M11.7784455,8.16736773 L9.00750128,5.25787634 C13.1151408,1.96775819 18.3277731,0 24,0 C29.6722269,0 34.8848592,1.96775819 38.9924987,5.25787634 L36.2215545,8.16736773 C32.8417833,5.55461305 28.6024413,4 24,4 C19.3975587,4 15.1582167,5.55461305 11.7784455,8.16736773 Z" id="Combined-Shape" fill="url(#linearGradient-9)" opacity="0.349999994"></path>
+                <path d="M9,32.2578763 C13.1076395,28.9677582 18.3202719,27 23.9924987,27 C29.6647256,27 34.8773579,28.9677582 38.9849974,32.2578763 L23.9924987,48 L9,32.2578763 Z" id="Combined-Shape" fill="url(#linearGradient-10)" opacity="0.249999985" transform="translate(23.992499, 37.500000) scale(1, -1) translate(-23.992499, -37.500000) "></path>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-11)" points="28.7544035 32 19.230594 32 23.9924987 27"></polygon>
+                <path d="M16.646119,41 L13.8604976,38.0750975 C16.6913073,35.9683304 20.200056,34.721575 24,34.721575 C27.799944,34.721575 31.3086927,35.9683304 34.1395024,38.0750975 L31.353881,41 C29.2624495,39.5627479 26.729458,38.721575 24,38.721575 C21.270542,38.721575 18.7375505,39.5627479 16.646119,41 Z" id="Combined-Shape" fill="url(#linearGradient-12)" opacity="0.349999994" transform="translate(24.000000, 37.860788) scale(1, -1) translate(-24.000000, -37.860788) "></path>
+                <path d="M11.7784455,48 L9.00750128,45.0905086 C13.1151408,41.8003905 18.3277731,39.8326323 24,39.8326323 C29.6722269,39.8326323 34.8848592,41.8003905 38.9924987,45.0905086 L36.2215545,48 C32.8417833,45.3872453 28.6024413,43.8326323 24,43.8326323 C19.3975587,43.8326323 15.1582167,45.3872453 11.7784455,48 Z" id="Combined-Shape" fill="url(#linearGradient-12)" opacity="0.349999994" transform="translate(24.000000, 43.916316) scale(1, -1) translate(-24.000000, -43.916316) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

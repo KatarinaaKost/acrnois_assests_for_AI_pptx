@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0086_S_disaster_recovery_orchestration</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="79.1201637%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="22.9383695%" x2="76.7485119%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="22.9383695%" x2="76.7485119%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#72A5ED" offset="0%"></stop>
+            <stop stop-color="#6698E3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="140.929458%" y1="150.136719%" x2="-19.3774417%" y2="-42.5097656%" id="linearGradient-4">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3866.000000, -294.000000)">
+            <g id="0086_S_disaster_recovery_orchestration" transform="translate(3866.000000, 294.000000)">
+                <path d="M2,25.0502035 C5.12329102,21.6834012 12.123291,20 23,20 L19,45 L2,45 L2,25.0502035 Z" id="Rectangle-12-Copy-3" fill="url(#linearGradient-1)" opacity="0.300000012" transform="translate(12.500000, 32.500000) scale(-1, 1) translate(-12.500000, -32.500000) "></path>
+                <path d="M23,25.0502035 C26.123291,21.6834012 33.123291,20 44,20 L40,45 L23,45 L23,25.0502035 Z" id="Rectangle-12-Copy-5" fill="url(#linearGradient-2)" opacity="0.219999999"></path>
+                <path d="M24.1266056,19.4641511 L19.3420184,17.765298 C17.7539911,17.2014405 16.8977891,15.488563 17.4035446,13.8872786 L26.0399581,16.4573011 L28,18.3925263 L28,17.243789 L22.0606602,11.3305402 C21.4748737,10.747327 21.4748737,9.80175173 22.0606602,9.2185386 C22.6464466,8.63532547 23.5961941,8.63532547 24.1819805,9.2185386 L30.3675431,15.3769285 L28.8882286,9.8803044 C28.6738159,9.08362045 29.1486896,8.26472821 29.9488887,8.05125739 C30.7490879,7.83778657 31.5715933,8.31057422 31.786006,9.10725817 L33.5,15.4758705 L33.5,12.25 C33.5,11.5596441 34.0596441,11 34.75,11 L34.75,11 C35.4403559,11 36,11.5596441 36,12.25 L36,30.5183875 L46,38 L46,45 L39.5,45 L16.5,21.6636272 C17.9142136,20.2556261 20.2071068,20.2556261 21.6213203,21.6636272 L28,28.0142858 L28,23.32053 L24.1266056,19.4641511 Z" id="Combined-Shape" fill="#4A90E2" opacity="0.649999976"></path>
+                <path d="M24.0565342,24.0881434 L28,28.0142858 L28,23.32053 L27.0627981,22.3874451 C29.3705554,21.4241489 32.3496227,20.7523588 36,20.3720747 L36,30.5183875 L41.6417123,34.739298 L40,45 L39.5,45 L23,28.2586891 L23,25.0502035 C23.3131956,24.7125893 23.6653736,24.3919025 24.0565342,24.0881434 Z" id="Combined-Shape" fill="url(#linearGradient-3)"></path>
+                <path d="M13.75,-1 L13.75,-1 C14.1661252,-1 14.5052989,-0.666167253 14.5119033,-0.250094464 L15,30.5 L12.5,30.5 L12.9880967,-0.250094464 C12.9947011,-0.666167253 13.3338748,-1 13.75,-1 Z" id="Rectangle-22-Copy-7" fill="url(#linearGradient-4)" transform="translate(13.750000, 14.750000) rotate(-45.000000) translate(-13.750000, -14.750000) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0066_S_easy_data_protection</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="-38.9277344%" y1="59.8697917%" x2="100%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="139.304316%" y2="138.040471%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="100%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#5A8FE6" offset="0%"></stop>
+            <stop stop-color="#5E92E9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="5.46355594%" y2="6.55768914%" id="linearGradient-5">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-44.7943511%" y1="-107.324219%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2836.000000, -1078.000000)">
+            <g id="0066_S_easy_data_protection" transform="translate(2836.000000, 1078.000000)">
+                <path d="M3,4 L25,4 L25,21.0174608 C25,23.1769669 24.003266,25.215587 22.2989932,26.5418301 L14,33 L5.70100676,26.5418301 C3.99673397,25.215587 3,23.1769669 3,21.0174608 L3,4 Z" id="Rectangle-6" fill="url(#linearGradient-1)" opacity="0.35"></path>
+                <path d="M14,4 L14,33 L5.70100676,26.5418301 C3.99673397,25.215587 3,23.1769669 3,21.0174608 L3,4 L14,4 Z" id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.4"></path>
+                <circle id="Oval-4" fill="url(#linearGradient-3)" opacity="0.45" cx="18" cy="21" r="7"></circle>
+                <path d="M14,15.2546893 L14,26.7453107 C12.1865159,25.4803646 11,23.3787451 11,21 C11,18.6212549 12.1865159,16.5196354 14,15.2546893 Z" id="Combined-Shape" fill="url(#linearGradient-4)"></path>
+                <path d="M24.261128,43 L14,37.075735 L14.5,36.2097096 C15.6045695,34.2965391 18.0509311,33.6410385 19.9641016,34.745608 L24.5884573,37.4154809 L15.5442286,21.7504174 C14.8538727,20.5546859 15.2635606,19.0257099 16.4592921,18.3353539 C17.6550237,17.644998 19.1839997,18.0546859 19.8743557,19.2504174 L24.8742338,27.9104604 C24.9656981,27.1566524 25.3981713,26.4535458 26.1064065,26.0446461 C27.302138,25.3542901 28.831114,25.763978 29.52147,26.9597096 L30.0213481,27.8255239 C30.1128124,27.0717159 30.5452857,26.3686093 31.2535208,25.9597096 C32.4492523,25.2693536 33.9782283,25.6790415 34.6685843,26.8747731 L35.1684927,27.7406399 C35.3734221,27.2599275 35.7302207,26.8391873 36.2176224,26.5577858 C37.413354,25.8674299 38.94233,26.2771177 39.6326859,27.4728493 L45.7910164,43 L24.261128,43 Z" id="Combined-Shape" fill="url(#linearGradient-5)" opacity="0.45"></path>
+                <path d="M23.438835,25.4242768 C23.1060063,25.8350734 22.7245582,26.210661 22.2989932,26.5418301 L19.5469901,28.6834036 L15.5442286,21.7504174 C14.8538727,20.5546859 15.2635606,19.0257099 16.4592921,18.3353539 C17.6550237,17.644998 19.1839997,18.0546859 19.8743557,19.2504174 L23.438835,25.4242768 Z" id="Combined-Shape" fill="url(#linearGradient-6)"></path>
+            </g>
+        </g>
+    </g>
+</svg>

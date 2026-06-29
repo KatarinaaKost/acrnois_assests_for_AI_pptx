@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0107_S_distributors</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="184.984895%" y1="17.9138171%" x2="-17.4800252%" y2="61.8205233%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="162.658691%" y1="-33.6791992%" x2="0%" y2="79.1625977%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="85.1969939%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#5689DC" offset="0%"></stop>
+            <stop stop-color="#6294E3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="0%" id="linearGradient-5">
+            <stop stop-color="#6C9CE5" offset="0%"></stop>
+            <stop stop-color="#72A3EC" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="327.050653%" id="linearGradient-6">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="138.402158%" x2="71.1371528%" y2="0%" id="linearGradient-7">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="0%" id="linearGradient-8">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="4.07858456%" y1="0%" x2="100%" y2="100%" id="linearGradient-9">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="0%" id="linearGradient-10">
+            <stop stop-color="#71A3F1" offset="0%"></stop>
+            <stop stop-color="#679AEB" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-11">
+            <stop stop-color="#5C90E3" offset="0%"></stop>
+            <stop stop-color="#4F83DA" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-4380.000000, -2057.000000)">
+            <g id="0107_S_distributors" transform="translate(4380.000000, 2057.000000)">
+                <polygon id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.45" points="31 17 31 23 39 23 47 32.5 47 41 1 41 1 17"></polygon>
+                <circle id="Oval-6" fill="url(#linearGradient-2)" opacity="0.4" cx="9" cy="42" r="4"></circle>
+                <circle id="Oval-6-Copy-5" fill="url(#linearGradient-2)" opacity="0.4" cx="39" cy="42" r="4"></circle>
+                <path d="M12.8739825,41 L5.12601749,41 C5.57006028,39.2747728 7.13616057,38 9,38 C10.8638394,38 12.4299397,39.2747728 12.8739825,41 Z" id="Combined-Shape-Copy-7" fill="url(#linearGradient-3)" opacity="0.45"></path>
+                <rect id="Rectangle-6" fill="url(#linearGradient-4)" opacity="0.3" x="5" y="11" width="34" height="24"></rect>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-5)" points="39 23 39 35 5 35 5 17 31 17 31 23"></polygon>
+                <polygon id="Combined-Shape-Copy-9" fill="url(#linearGradient-6)" opacity="0.45" points="14 2 19 2 19 6.07763672 14 6"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-7)" points="14 11 19 11 19 22 22 22 16.5 30 11 22 14 22"></polygon>
+                <polygon id="Rectangle" fill="url(#linearGradient-8)" points="8 31 25 31 25 35 8 35"></polygon>
+                <path d="M37,6 C38.1045695,6 39,6.8954305 39,8 L39,11 L5,11 L5,8 C5,6.8954305 5.8954305,6 7,6 L37,6 Z M31.5,10 C32.3284271,10 33,9.32842712 33,8.5 C33,7.67157288 32.3284271,7 31.5,7 C30.6715729,7 30,7.67157288 30,8.5 C30,9.32842712 30.6715729,10 31.5,10 Z" id="Combined-Shape" fill="url(#linearGradient-9)" opacity="0.45"></path>
+                <rect id="Rectangle-13" fill="url(#linearGradient-10)" x="14" y="6" width="5" height="5"></rect>
+                <circle id="Oval-8-Copy-12" fill="url(#linearGradient-11)" cx="36.5" cy="8.5" r="1.5"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0054_S_efficient</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="105.233397%" y1="100%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#72B2100" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#8BBBFD" offset="0%"></stop>
+            <stop stop-color="#568ADB" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="114.174473%" x2="100%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#72B2100" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-39.9163796%" y1="149.279301%" x2="80.2723669%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2322.000000, -1078.000000)">
+            <g id="0054_S_efficient" transform="translate(2322.000000, 1078.000000)">
+                <polygon id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.4" points="20 28.0080195 12 20.0080195 4 28.0080195 4 42 44 42 44 20.0080195 36 12.0080195"></polygon>
+                <polygon id="Path-6" fill="url(#linearGradient-2)" points="12 42.0080195 20 34 28 36.8860683 44 21 44 42.0080195"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" fill-rule="nonzero" opacity="0.5" points="4 31.2870143 28.1058177 7.18119654 26.3388348 5.41421356 34.1170094 4 32.7027958 11.7781746 30.9350288 10.0104076 22.0961941 18.8492424 22.09786 18.8460085 4 36.9438685"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-4)" points="13.6394974 21.6475169 16.4679245 24.475944 4 36.9438685 4 31.2870143 13.6394974 21.6475169"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0068_S_attaching_a_USB_drive</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="23.4049479%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="87.2589111%" y2="73.6816406%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="138.877869%" y2="185.058594%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="138.402158%" x2="71.1371528%" y2="0%" id="linearGradient-5">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="83.0759684%" y1="12.6581828%" x2="19.2560832%" y2="89.3783569%" id="linearGradient-6">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#6A9FED" offset="0%"></stop>
+            <stop stop-color="#72A6F1" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#7FAEF3" offset="0%"></stop>
+            <stop stop-color="#84B3F9" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2836.000000, -1470.000000)">
+            <g id="0068_S_attaching_a_USB_drive" transform="translate(2836.000000, 1470.000000)">
+                <polygon id="Combined-Shape-Copy-10" fill="url(#linearGradient-1)" opacity="0.45" transform="translate(34.000000, 24.000000) scale(1, -1) translate(-34.000000, -24.000000) " points="31 3 37 3 37 35 41 35 34 45 27 35 31 35"></polygon>
+                <polygon id="Combined-Shape-Copy-12" fill="url(#linearGradient-2)" opacity="0.45" points="24 22 17 32 13 32 6 22 6 12 24 12"></polygon>
+                <polygon id="Combined-Shape-Copy-13" fill="url(#linearGradient-3)" opacity="0.35" points="24 22 17 32 13 32 6 22"></polygon>
+                <rect id="Rectangle-6-Copy" fill="url(#linearGradient-4)" opacity="0.5" x="8" y="4" width="14" height="11"></rect>
+                <rect id="Rectangle-5-Copy-2" fill="url(#linearGradient-5)" x="10" y="8" width="3" height="3"></rect>
+                <rect id="Rectangle-5-Copy-3" fill="url(#linearGradient-5)" x="17" y="8" width="3" height="3"></rect>
+                <path d="M44,37.010498 L44,41.010498 L21,41.010498 C16.581722,41.010498 13,37.428776 13,33.010498 L13,32 L17,32 L17,33.010498 C17,35.219637 18.790861,37.010498 21,37.010498 L44,37.010498 Z" id="Rectangle-19" fill="url(#linearGradient-6)" fill-rule="nonzero" opacity="0.45"></path>
+                <rect id="Rectangle-33" fill="url(#linearGradient-7)" x="8" y="12" width="14" height="3"></rect>
+                <rect id="Rectangle-36" fill="url(#linearGradient-8)" x="31" y="37" width="6" height="4"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

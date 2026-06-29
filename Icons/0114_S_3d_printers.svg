@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0114_S_3d_printers</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="67.0201741%" x2="100%" y2="34.1921491%" id="linearGradient-2">
+            <stop stop-color="#89B3F7" offset="0%"></stop>
+            <stop stop-color="#6691DB" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-8.92857143%" x2="100%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="10.5767144%" x2="0%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#75A8F4" offset="0%"></stop>
+            <stop stop-color="#5B92E3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="-8.01269531%" y2="-16.5527344%" id="linearGradient-7">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-4894.000000, -1078.000000)">
+            <g id="0114_S_3d_printers" transform="translate(4894.000000, 1078.000000)">
+                <polygon id="Combined-Shape-Copy-24" fill="url(#linearGradient-1)" opacity="0.4" points="11 40.4274688 11 25.5 24 18 37 25.5 37 40.5 24 48"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-2)" points="11.0279628 25.4838676 24 33 24 48 11 40.4274688 11 25.5"></polygon>
+                <polygon id="Rectangle-3" fill="url(#linearGradient-3)" opacity="0.550000012" points="19 0 29 0 29 15 19 15"></polygon>
+                <polygon id="Rectangle-5" fill="url(#linearGradient-4)" opacity="0.550000012" points="22 15 26 15 26 25 22 25"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-5)" points="22 19.1538462 24 18 26 19.1538462 26 25 22 25"></polygon>
+                <polygon id="Rectangle-4" fill="url(#linearGradient-6)" opacity="0.400000006" points="2 5 46 5 46 10 2 10"></polygon>
+                <polygon id="Rectangle-7" fill="url(#linearGradient-7)" points="19 5 29 5 29 10 19 10"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

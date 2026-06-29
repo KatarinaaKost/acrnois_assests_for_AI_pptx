@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0084_S_boost_business_continuity</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="42.5411344%" y1="0%" x2="42.5411344%" y2="84.9150687%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="42.1289057%" y1="13.0486382%" x2="42.1289057%" y2="91.6151259%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-22.7909483%" y1="76.6468395%" x2="100%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="11.1239347%" y1="18.2054924%" x2="65.5095881%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="5.98961207%" id="linearGradient-5">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3351.000000, -2253.000000)">
+            <g id="0084_S_boost_business_continuity" transform="translate(3351.000000, 2253.000000)">
+                <path d="M21,41 C11.0588745,41 3,32.9411255 3,23 C3,13.0588745 11.0588745,5 21,5 C30.9411255,5 39,13.0588745 39,23 C39,32.9411255 30.9411255,41 21,41 Z M21,35 C27.627417,35 33,29.627417 33,23 C33,16.372583 27.627417,11 21,11 C14.372583,11 9,16.372583 9,23 C9,29.627417 14.372583,35 21,35 Z" id="Oval-4" fill="url(#linearGradient-1)" fill-rule="nonzero" opacity="0.349999994"></path>
+                <path d="M21,35 L38,35 L38,32 L47,38.5 L38,44 L38,41 L21,41 C11.0588745,41 3,32.9411255 3,23 C3,13.0588745 11.0588745,5 21,5 L21,11 C14.372583,11 9,16.372583 9,23 C9,29.627417 14.372583,35 21,35 Z" id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.75"></path>
+                <polygon id="Combined-Shape-Copy-46" fill="url(#linearGradient-3)" opacity="0.300000012" points="38 41 2 41 2 35 38 35 38 32 47 38.5 38 44"></polygon>
+                <path d="M12.7659785,28.6762003 C11.6522643,27.0636876 11,25.1080161 11,23 C11,17.4771525 15.4771525,13 21,13 C26.5228475,13 31,17.4771525 31,23 C31,25.1080161 30.3477357,27.0636876 29.2340215,28.6762003 C26.9232521,26.9930494 24.0775956,26 21,26 C17.9224044,26 15.0767479,26.9930494 12.7659785,28.6762003 Z" id="Combined-Shape" fill="url(#linearGradient-4)" opacity="0.399999976"></path>
+                <path d="M25.7631397,27.75 C27.419994,27.75 28.7631397,26.4068542 28.7631397,24.75 C28.7631397,23.6454305 27.7631397,18.9787638 25.7631397,10.75 C23.7631397,18.9787638 22.7631397,23.6454305 22.7631397,24.75 C22.7631397,26.4068542 24.1062855,27.75 25.7631397,27.75 Z" id="Oval-8" fill="url(#linearGradient-5)" transform="translate(25.763140, 19.250000) rotate(-300.000000) translate(-25.763140, -19.250000) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

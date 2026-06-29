@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0088_S_сryptomining_blocker</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-56.199071%" y1="-51.3798636%" x2="296.235178%" y2="296.29158%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#538FE7" offset="0%"></stop>
+            <stop stop-color="#4C8BE3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-539.649374%" y1="-541.468749%" x2="77.3111804%" y2="74.3654446%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="192.275708%" y1="262.173658%" x2="15.6216759%" y2="18.6200952%" id="linearGradient-5">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="83.747517%" y1="86.977158%" x2="-80.4791057%" y2="-151.25459%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="31.5709185%" y1="0%" x2="77.1015904%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3866.000000, -686.000000)">
+            <g id="0088_S_сryptomining_blocker" transform="translate(3866.000000, 686.000000)">
+                <path d="M17.9791847,41.0208153 C11.3402718,34.3819023 11.3402718,23.6180977 17.9791847,16.9791847 C24.6180977,10.3402718 35.3819023,10.3402718 42.0208153,16.9791847 C48.6597282,23.6180977 48.6597282,34.3819023 42.0208153,41.0208153 C35.3819023,47.6597282 24.6180977,47.6597282 17.9791847,41.0208153 Z M19,25 L19,33 L41,33 L41,25 L19,25 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.5"></path>
+                <path d="M1.19060249,34.631728 C1.72447787,26.1875632 5.2676523,17.8267561 11.7972042,11.2972042 C18.3267561,4.7676523 26.6875632,1.22447787 35.131728,0.690602487 C28.764128,4.6171593 22.3286726,9.68750253 16.2580876,15.7580876 C10.1875025,21.8286726 5.1171593,28.264128 1.19060249,34.631728 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.6"></path>
+                <path d="M19.9962043,15.2535637 C18.3692222,16.439613 16.9608172,17.9074868 15.8427669,19.5854076 L7.55456352,11.2972042 C7.16403923,10.9066799 7.16403923,10.2735149 7.55456352,9.88299064 L10.3829906,7.05456352 C10.7735149,6.66403923 11.4066799,6.66403923 11.7972042,7.05456352 L19.9962043,15.2535637 Z" id="Path" fill="url(#linearGradient-2)" opacity="0.550000012"></path>
+                <path d="M9.76126094,13.5039016 C10.4041392,12.7479403 11.082797,12.0116114 11.7972042,11.2972042 C12.5116114,10.582797 13.2479403,9.90413921 14.0039016,9.26126094 L18.4073136,13.664673 C17.6863557,14.3485785 16.9697146,15.0464605 16.2580876,15.7580876 C15.5464605,16.4697146 14.8485785,17.1863557 14.164673,17.9073136 L9.76126094,13.5039016 Z" id="Combined-Shape" fill="url(#linearGradient-3)"></path>
+                <path d="M43.7464363,39.0037957 L46.4454365,41.7027958 C46.8359608,42.0933201 46.8359608,42.7264851 46.4454365,43.1170094 L43.6170094,45.9454365 C43.2264851,46.3359608 42.5933201,46.3359608 42.2027958,45.9454365 L39.4145924,43.1572331 C41.0925132,42.0391828 42.560387,40.6307778 43.7464363,39.0037957 Z" id="Path" fill="url(#linearGradient-4)" opacity="0.550000012"></path>
+                <path d="M29.7426407,25 L21.2573593,25 L15.8427669,19.5854076 C16.9608172,17.9074868 18.3692222,16.439613 19.9962043,15.2535637 L29.7426407,25 Z" id="Path" fill="url(#linearGradient-5)"></path>
+                <path d="M37.7426407,33 L43.7464363,39.0037957 C42.560387,40.6307778 41.0925132,42.0391828 39.4145924,43.1572331 L29.2573593,33 L37.7426407,33 Z" id="Path" fill="url(#linearGradient-6)"></path>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-7)" opacity="0.3" points="29.7426407 25 37.7426407 33 29.2573593 33 21.2573593 25 29.7426407 25"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

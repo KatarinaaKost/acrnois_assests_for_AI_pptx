@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0085_S_acronis_universal_restore</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="110.143591%" y1="50%" x2="30.7689525%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#5E95EB" offset="0%"></stop>
+            <stop stop-color="#699FF3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-8.91335227%" x2="65.5095881%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="72.5802958%" y1="-11.9600184%" x2="72.5802951%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="140.929458%" y1="150.136719%" x2="-19.3774417%" y2="-42.5097656%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="135.636393%" y1="-32.5561523%" x2="-47.5708008%" y2="130.480957%" id="linearGradient-7">
+            <stop stop-color="#6FA2EC" offset="0%"></stop>
+            <stop stop-color="#5C90DF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3866.000000, -98.000000)">
+            <g id="0085_S_acronis_universal_restore" transform="translate(3866.000000, 98.000000)">
+                <polygon id="Rectangle-8-Copy-23" fill="url(#linearGradient-1)" opacity="0.45" points="4 32 44 32 44 42 4 42"></polygon>
+                <polygon id="Fill-1-Copy-14" fill="url(#linearGradient-2)" opacity="0.550000012" transform="translate(24.000000, 24.500000) scale(-1, 1) rotate(90.000000) translate(-24.000000, -24.500000) " points="18.5 21.5 18.5 18.5 9.5 24.5 18.5 30.5 18.5 27.5 38.5 27.5 38.5 21.5"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" points="21 32 27 32 27 39 21 39"></polygon>
+                <polygon id="Rectangle-8-Copy-24" fill="url(#linearGradient-1)" opacity="0.45" points="4 5 44 5 44 25 4 25"></polygon>
+                <polygon id="Rectangle-20-Copy-43" fill="url(#linearGradient-4)" opacity="0.449999988" points="15 8 15 23 12 23 12 8"></polygon>
+                <polygon id="Rectangle-20-Copy-47" fill="url(#linearGradient-4)" opacity="0.449999988" points="10 8 10 23 7 23 7 8"></polygon>
+                <polygon id="Rectangle-20-Copy-48" fill="url(#linearGradient-4)" opacity="0.449999988" points="20 8 20 23 17 23 17 8"></polygon>
+                <polygon id="Rectangle-20-Copy-49" fill="url(#linearGradient-4)" opacity="0.449999988" points="25 8 25 23 22 23 22 8"></polygon>
+                <polygon id="Rectangle-20-Copy-50" fill="url(#linearGradient-4)" opacity="0.449999988" points="30 8 30 23 27 23 27 8"></polygon>
+                <polygon id="Combined-Shape-Copy-53" fill="url(#linearGradient-5)" points="27 25 21 25 21 19 18 19 24 10 30 19 27 19"></polygon>
+                <circle id="Oval-8-Copy-45" fill="#FFFFFF" cx="9.5" cy="37.5" r="1.5"></circle>
+                <circle id="Oval-8-Copy-46" fill="url(#linearGradient-6)" cx="34.5" cy="21.5" r="1.5"></circle>
+                <circle id="Oval-8-Copy-47" fill="url(#linearGradient-7)" cx="15.5" cy="37.5" r="1.5"></circle>
+                <circle id="Oval-8-Copy-48" fill="url(#linearGradient-6)" cx="39.5" cy="21.5" r="1.5"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

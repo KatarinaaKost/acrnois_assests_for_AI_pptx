@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0111_S_robots</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="122.981775%" y1="-28.0246311%" x2="122.981775%" y2="62.5054253%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="164.177817%" y1="65.6880667%" x2="-82.4123981%" y2="34.5221974%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="138.928034%" y1="137.579474%" x2="0%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="153.076172%" y1="-13.9229911%" x2="153.076172%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#6A9CE6" offset="0%"></stop>
+            <stop stop-color="#3B73D0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="122.981771%" y1="-52.8645833%" x2="11.6644965%" y2="85.3081597%" id="linearGradient-5">
+            <stop stop-color="#70B1FF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="161.082252%" y1="-7.25411569%" x2="-74.5403318%" y2="53.228817%" id="linearGradient-6">
+            <stop stop-color="#70B1FF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-4894.000000, -490.000000)">
+            <g id="0111_S_robots" transform="translate(4894.000000, 490.000000)">
+                <polygon id="Rectangle-44" fill="url(#linearGradient-1)" opacity="0.550000012" points="40.3761543 0.949747468 42.4974747 3.07106781 29.7695526 15.7989899 27.6482323 13.6776695"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.599999964" points="3.22539674 48 0 48 0 45.5685425 21.2842712 24.2842712 24.1126984 27.1126984"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.599999964" points="10.2964646 48 4.63961031 48 24.8198052 27.8198052 27.6482323 30.6482323"></polygon>
+                <polygon id="Rectangle-44-Copy" fill="url(#linearGradient-1)" opacity="0.550000012" points="44.618795 2.36396103 46.7401154 4.48528137 32.5979797 18.627417 30.4766594 16.5060967"></polygon>
+                <path d="M27.6482323,13.6776695 L38.254834,24.2842712 L30.4766594,32.0624458 C28.1335137,34.4055916 24.3345238,34.4055916 21.991378,32.0624458 L19.8700577,29.9411255 C17.5269119,27.5979797 17.5269119,23.7989899 19.8700577,21.4558441 L27.6482323,13.6776695 Z" id="Rectangle-46" fill="url(#linearGradient-3)" opacity="0.450000018"></path>
+                <polygon id="Rectangle-44-Copy-2" fill="url(#linearGradient-1)" opacity="0.550000012" points="44.618795 8.02081528 46.7401154 10.1421356 35.4264069 21.4558441 33.3050865 19.3345238"></polygon>
+                <polygon id="Rectangle-44-Copy-3" fill="url(#linearGradient-1)" opacity="0.550000012" points="44.618795 13.6776695 46.7401154 15.7989899 38.254834 24.2842712 36.1335137 22.1629509"></polygon>
+                <polygon id="Rectangle-44-Copy-9" fill="url(#linearGradient-4)" points="34.0121933 7.3137085 36.1335137 9.43502884 29.7695526 15.7989899 27.6482323 13.6776695"></polygon>
+                <polygon id="Rectangle-44-Copy-8" fill="url(#linearGradient-4)" points="37.5477272 9.43502884 39.6690476 11.5563492 32.5979797 18.627417 30.4766594 16.5060967"></polygon>
+                <polygon id="Rectangle-44-Copy-10" fill="url(#linearGradient-4)" points="38.254834 14.3847763 40.3761543 16.5060967 35.4264069 21.4558441 33.3050865 19.3345238"></polygon>
+                <polygon id="Rectangle-44-Copy-11" fill="url(#linearGradient-4)" points="40.3761543 17.9203102 42.4974747 20.0416306 38.254834 24.2842712 36.1335137 22.1629509"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-5)" opacity="0.519999981" points="25.5269119 14.3847763 26.2340187 20.7487373 22.6984848 24.2842712 19.8700577 21.4558441 20.5561032 13.6987308 20.6049701 13.7054752 20.5771645 13.6776695 26.9411255 7.3137085 29.0624458 10.8492424"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-6)" opacity="0.479999989" points="16.0119657 48 0 48 0 39.2480408 13.5060967 27.8198052 24.1126984 38.4264069"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

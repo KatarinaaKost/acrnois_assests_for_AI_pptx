@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0075_S_multiple_recovery_point_times</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="56.6443637%" y1="13.3723958%" x2="0%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="67.7978516%" y1="11.8483665%" x2="0%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="97.3253038%" y1="12.7263145%" x2="77.8211806%" y2="12.7263144%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="151.669431%" y1="50%" x2="0%" y2="69.6289062%" id="linearGradient-5">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#70A6F3" offset="0%"></stop>
+            <stop stop-color="#4E85DC" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#4A83DE" offset="0%"></stop>
+            <stop stop-color="#4E85DC" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#669AE7" offset="0%"></stop>
+            <stop stop-color="#6196E3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-9">
+            <stop stop-color="#82AEEC" offset="0%"></stop>
+            <stop stop-color="#7DAAE9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-10">
+            <stop stop-color="#88B6F6" offset="0%"></stop>
+            <stop stop-color="#699AE2" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3351.000000, -490.000000)">
+            <g id="0075_S_multiple_recovery_point_times" transform="translate(3351.000000, 490.000000)">
+                <rect id="Rectangle-8-Copy-11" fill="url(#linearGradient-1)" opacity="0.55" x="2" y="32" width="14" height="14"></rect>
+                <rect id="Rectangle-8-Copy-12" fill="url(#linearGradient-1)" opacity="0.45" x="12" y="28" width="14" height="14"></rect>
+                <rect id="Rectangle-8-Copy-13" fill="url(#linearGradient-1)" opacity="0.35" x="22" y="24" width="14" height="14"></rect>
+                <path d="M11,34 L7,34 L7,21 C7,11.6111593 14.6111593,4 24,4 L41,4 L41,8 L24,8 C16.8202983,8 11,13.8202983 11,21 L11,34 Z" id="Path-3" fill="url(#linearGradient-2)" fill-rule="nonzero" opacity="0.55"></path>
+                <path d="M21,30 L17,30 L17,21 C17,11.6111593 24.6111593,4 34,4 L41,4 L41,8 L34,8 C26.8202983,8 21,13.8202983 21,21 L21,30 Z" id="Path-3-Copy" fill="url(#linearGradient-3)" fill-rule="nonzero" opacity="0.45"></path>
+                <path d="M31.1481481,26 L27,26 L27,17.5 C27,10.0441559 33.2680135,4 41,4 L41,8 C35.5589725,8 31.1481481,12.2532949 31.1481481,17.5 L31.1481481,26 Z" id="Path-3-Copy-2" fill="url(#linearGradient-4)" fill-rule="nonzero" opacity="0.35"></path>
+                <path d="M39.9400024,8 L31,8 C33.432221,5.52999666 36.2107304,4 39.9400024,4 L39.9400024,1 L47,6 L39.9400024,11 L39.9400024,8 Z" id="Combined-Shape" fill="url(#linearGradient-5)"></path>
+                <rect id="Rectangle-16" fill="url(#linearGradient-6)" x="12" y="32" width="4" height="10"></rect>
+                <rect id="Rectangle-16-Copy-2" fill="url(#linearGradient-7)" x="7" y="32" width="4" height="2"></rect>
+                <rect id="Rectangle-16-Copy-3" fill="url(#linearGradient-8)" x="17" y="28" width="4" height="2"></rect>
+                <rect id="Rectangle-16-Copy-4" fill="url(#linearGradient-9)" x="27" y="24" width="4" height="2"></rect>
+                <rect id="Rectangle-16-Copy" fill="url(#linearGradient-10)" x="22" y="28" width="4" height="10"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0110_S_internet_of_ things</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="-21.4737602%" y1="-20.4927885%" x2="100%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#72B2100" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="6.04980469%" y2="12.7286044%" id="linearGradient-2">
+            <stop stop-color="#88B4F1" offset="0%"></stop>
+            <stop stop-color="#7AA8E9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="146.672712%" y1="138.830566%" x2="0%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="213.553441%" y1="-36.4461263%" x2="0%" y2="40.6311035%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="198.76709%" y1="194.958496%" x2="0%" y2="20.6420898%" id="linearGradient-5">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-70.0541053%" y1="-62.4084473%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#70B1FF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-4894.000000, -294.000000)">
+            <g id="0110_S_internet_of_-things" transform="translate(4894.000000, 294.000000)">
+                <polygon id="Rectangle-42" fill="url(#linearGradient-1)" opacity="0.330000013" points="0 0 26 0 26 34 0 34"></polygon>
+                <path d="M11,3 L15,3 C18.3137085,3 21,5.6862915 21,9 C21,12.3137085 18.3137085,15 15,15 L11,15 C7.6862915,15 5,12.3137085 5,9 C5,5.6862915 7.6862915,3 11,3 Z" id="Rectangle-43" fill="url(#linearGradient-2)"></path>
+                <path d="M9,6 L11,6 L11,12 L9,12 L9,6 Z M15,6 L17,6 L17,12 L15,12 L15,6 Z" id="Combined-Shape" fill="url(#linearGradient-3)"></path>
+                <path d="M11,18 L15,18 C18.3137085,18 21,20.6862915 21,24 C21,27.3137085 18.3137085,30 15,30 L11,30 C7.6862915,30 5,27.3137085 5,24 C5,20.6862915 7.6862915,18 11,18 Z" id="Rectangle-43-Copy" fill="url(#linearGradient-2)"></path>
+                <path d="M9,21 L11,21 L11,27 L9,27 L9,21 Z M15,21 L17,21 L17,27 L15,27 L15,21 Z" id="Combined-Shape-Copy-28" fill="url(#linearGradient-3)"></path>
+                <path d="M11,30 L15,30 L15,35 C15,39.9705627 19.0294373,44 24,44 C28.9705627,44 33,39.9705627 33,35 L33,24 C33,22.8954305 33.8954305,22 35,22 C36.1045695,22 37,22.8954305 37,24 L37,35 C37,42.1797017 31.1797017,48 24,48 C16.8202983,48 11,42.1797017 11,35 L11,30 Z" id="Combined-Shape" fill="url(#linearGradient-4)" fill-rule="nonzero" opacity="0.450000018"></path>
+                <circle id="Oval-20" fill="url(#linearGradient-5)" cx="35" cy="24" r="2"></circle>
+                <path d="M40.1348489,20.8651511 C38.7453819,19.7009355 36.9545471,19 35,19 C33.0454529,19 31.2546181,19.7009355 29.8651511,20.8651511 L27.0293717,18.0293717 C29.1488514,16.1447978 31.9407348,15 35,15 C38.0592652,15 40.8511486,16.1447978 42.9706283,18.0293717 L40.1348489,20.8651511 Z" id="Combined-Shape" fill="url(#linearGradient-6)" fill-rule="nonzero" opacity="0.670000017" style="mix-blend-mode: multiply;"></path>
+                <path d="M45.0950247,15.9049753 C39.3816319,10.6983416 30.6183681,10.6983416 24.9049753,15.9049753 L22.0741029,13.0741029 C29.3534157,6.30863235 40.6465843,6.30863235 47.9258971,13.0741029 L45.0950247,15.9049753 Z" id="Combined-Shape" fill="url(#linearGradient-6)" fill-rule="nonzero" opacity="0.670000017" style="mix-blend-mode: multiply;"></path>
+            </g>
+        </g>
+    </g>
+</svg>

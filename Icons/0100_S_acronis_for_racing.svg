@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0100_S_acronis_for_racing</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="114.8822%" y1="73.1483505%" x2="85.1177999%" y2="3.02781783%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="27.4875515%" y1="0%" x2="0%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="8.50870376%" y2="89.1937884%" id="linearGradient-3">
+            <stop stop-color="#93C0FF" offset="0%"></stop>
+            <stop stop-color="#5D90DE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="9.73165761%" y1="50%" x2="100%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="85.117799%" y1="100%" x2="85.1177999%" y2="3.02781783%" id="linearGradient-5">
+            <stop stop-color="#5A99FA" offset="0%"></stop>
+            <stop stop-color="#5A99FA" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="68.781997%" x2="26.3515102%" y2="-12.6805263%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-4380.000000, -686.000000)">
+            <g id="0100_S_acronis_for_racing" transform="translate(4380.000000, 686.000000)">
+                <polygon id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.599999964" points="15.8231333 44 2.5 12.612665 5.26151456 11.4404716 19.0822144 44"></polygon>
+                <polygon id="Rectangle-3" fill="url(#linearGradient-2)" opacity="0.45" transform="translate(23.032722, 17.476546) rotate(-23.000000) translate(-23.032722, -17.476546) " points="9.03272161 6.97654647 37.0327216 6.97654647 37.0327216 27.9765465 9.03272161 27.9765465"></polygon>
+                <path d="M9.03272161,13.9765465 L16.0327216,13.9765465 L16.0327216,20.9765465 L9.03272161,20.9765465 L9.03272161,13.9765465 Z M16.0327216,6.97654647 L23.0327216,6.97654647 L23.0327216,13.9765465 L16.0327216,13.9765465 L16.0327216,6.97654647 Z M16.0327216,20.9765465 L23.0327216,20.9765465 L23.0327216,27.9765465 L16.0327216,27.9765465 L16.0327216,20.9765465 Z M30.0327216,6.97654647 L37.0327216,6.97654647 L37.0327216,13.9765465 L30.0327216,13.9765465 L30.0327216,6.97654647 Z M30.0327216,20.9765465 L37.0327216,20.9765465 L37.0327216,27.9765465 L30.0327216,27.9765465 L30.0327216,20.9765465 Z M23.0327216,13.9765465 L30.0327216,13.9765465 L30.0327216,20.9765465 L23.0327216,20.9765465 L23.0327216,13.9765465 Z" id="Combined-Shape" fill="url(#linearGradient-3)" transform="translate(23.032722, 17.476546) rotate(-23.000000) translate(-23.032722, -17.476546) "></path>
+                <path d="M35.2931407,33 L24.7068593,33 L23.4881093,36 L36.5118907,36 L35.2931407,33 Z M34.0743907,30 L30,19.9707305 L25.9256093,30 L34.0743907,30 Z M37.7306407,39 L22.2693593,39 L20.2381093,44 L17,44 L28.3809454,16 L31.6201172,16 L31.6195849,16.0013046 L43,44 L39.7618907,44 L37.7306407,39 Z" id="Combined-Shape" fill="url(#linearGradient-4)" fill-rule="nonzero" opacity="0.75"></path>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-5)" points="18.0185388 41.4941373 19.0822144 44 17 44 18.0185388 41.4941373"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-6)" points="34.8216617 23.8792223 32.0634575 25.0500105 30 19.9707305 27.0765932 27.1668088 23.1676336 28.8260637 28.3809454 16 31.6201172 16 31.6195849 16.0013046 34.8216617 23.8792223"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

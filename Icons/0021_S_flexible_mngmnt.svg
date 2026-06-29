@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0021_S_flexible_mngmnt</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="145.655981%" y1="143.896484%" x2="0%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="132.950846%" x2="100%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="88.9682112%" y2="70.1416016%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-780.000000, -1666.000000)">
+            <g id="0021_S_flexible_mngmnt" transform="translate(780.000000, 1666.000000)">
+                <rect id="Rectangle-2" fill="url(#linearGradient-1)" opacity="0.6" x="14" y="6" width="29" height="6"></rect>
+                <rect id="Rectangle-10" fill="url(#linearGradient-2)" x="36" y="3" width="3" height="6"></rect>
+                <rect id="Rectangle-10-Copy" fill="url(#linearGradient-2)" x="18" y="3" width="3" height="6"></rect>
+                <path d="M14,12 L43,12 L43,32 L14,32 L14,12 Z M34,20 L34,26 L40,26 L40,20 L34,20 Z" id="Combined-Shape" fill="url(#linearGradient-3)" opacity="0.45" style="mix-blend-mode: multiply;"></path>
+                <path d="M17,17 C24.7319865,17 31,23.2680135 31,31 C31,38.7319865 24.7319865,45 17,45 C9.2680135,45 3,38.7319865 3,31 C3,28.1268021 3.86552343,25.455758 5.35006285,23.2333752 L10.3428931,26.5619287 C9.49458482,27.8318617 9,29.3581726 9,31 C9,35.418278 12.581722,39 17,39 C21.418278,39 25,35.418278 25,31 C25,26.581722 21.418278,23 17,23 L17,26 L9,20 L17,14 L17,17 Z" id="Combined-Shape" fill="url(#linearGradient-4)" opacity="0.6"></path>
+            </g>
+        </g>
+    </g>
+</svg>

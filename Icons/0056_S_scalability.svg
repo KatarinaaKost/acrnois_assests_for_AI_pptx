@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0056_S_scalability</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="114.174473%" x2="100%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#72B2100" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-28.2545284%" y1="120.70638%" x2="100%" y2="15.3085943%" id="linearGradient-3">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2322.000000, -1470.000000)">
+            <g id="0056_S_scalability" transform="translate(2322.000000, 1470.000000)">
+                <rect id="Rectangle-6-Copy" fill="url(#linearGradient-1)" opacity="0.35" x="5" y="11" width="32" height="32"></rect>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.5" points="11.8578644 31.8994949 35.8994949 7.85786438 33.7781746 5.73654403 43.6776695 4.32233047 42.263456 14.2218254 40.1421356 12.1005051 16.1005051 36.1421356 18.2218254 38.263456 8.32233047 39.6776695 9.73654403 29.7781746"></polygon>
+                <rect id="Rectangle-6" fill="url(#linearGradient-1)" opacity="0.400000006" x="5" y="21" width="22" height="22"></rect>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" points="22.7573593 21 27 21 27 25.2426407 16.1005051 36.1421356 18.2218254 38.263456 8.32233047 39.6776695 9.73654403 29.7781746 11.8578644 31.8994949"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

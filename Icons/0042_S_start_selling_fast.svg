@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0042_S_start_selling_fast</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="111.76092%" x2="50%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-43.9697266%" y1="165.596278%" x2="100%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-31.203125%" x2="0%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-21.125%" x2="0%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-38.618608%" x2="0%" y2="126.544744%" id="linearGradient-5">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="213.315255%" y1="144.939507%" x2="21.0396903%" y2="27.61773%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-1808.000000, -1078.000000)">
+            <g id="0042_S_start_selling_fast" transform="translate(1808.000000, 1078.000000)">
+                <path d="M26,20.6676202 C21.9661596,19.5701831 19,15.8814834 19,11.5 C19,6.25329488 23.2532949,2 28.5,2 C33.7467051,2 38,6.25329488 38,11.5 C38,15.8814834 35.0338404,19.5701831 31,20.6676202 L31,46 L26,46 L26,20.6676202 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.45"></path>
+                <polygon id="Rectangle-62-Copy" fill="url(#linearGradient-2)" opacity="0.45" points="5 28 10 28 10 46 5 46"></polygon>
+                <path d="M13,22 L21,22 C26.5228475,22 31,26.4771525 31,32 L31,34 L23,34 C17.4771525,34 13,29.5228475 13,24 L13,22 Z" id="Rectangle-63" fill="url(#linearGradient-3)" opacity="0.5"></path>
+                <path d="M44,34 L44,36 C44,41.5228475 39.5228475,46 34,46 L26,46 L26,44 C26,38.4771525 30.4771525,34 36,34 L44,34 Z" id="Rectangle-63-Copy" fill="url(#linearGradient-4)" opacity="0.5"></path>
+                <path d="M21,29 L21,30 C21,35.5228475 16.5228475,40 11,40 L5,40 L5,39 C5,33.4771525 9.4771525,29 15,29 L21,29 Z" id="Rectangle-63-Copy-2" fill="url(#linearGradient-5)" opacity="0.45"></path>
+                <path d="M27.5,17.4645556 C25.8038529,17.2219407 24.5,15.763236 24.5,14 L26.5,14 C26.5,14.8284271 27.1715729,15.5 28,15.5 L29.0007054,15.5 C29.8287429,15.5 30.5,14.8287429 30.5,14.0007054 C30.5,13.1726678 29.8287429,12.5014108 29.0007054,12.5014108 L28.0007054,12.5014108 C26.0673192,12.5014108 24.5,10.9340916 24.5,9.00070539 C24.5,7.23732359 25.8038059,5.77846197 27.5,5.53553811 L27.5,4 L29.5,4 L29.5,5.53544443 C31.1961471,5.77805926 32.5,7.23676405 32.5,9 L30.5,9 C30.5,8.17157288 29.8284271,7.5 29,7.5 L28.0007054,7.5 C27.1718887,7.5 26.5,8.17188869 26.5,9.00070539 C26.5,9.82952209 27.1718887,10.5014108 28.0007054,10.5014108 L29.0007054,10.5014108 C30.9333124,10.5014108 32.5,12.0680983 32.5,14.0007054 C32.5,15.7637955 31.1961,17.2223434 29.5,17.4646491 L29.5,19 L27.5,19 L27.5,17.4645556 Z" id="Combined-Shape" fill="url(#linearGradient-6)" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

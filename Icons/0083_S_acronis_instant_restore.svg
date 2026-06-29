@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0083_S_acronis_instant_restore</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="24.8057048%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="58.5030082%" y1="-6.16934195%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="112.871955%" y1="125.006127%" x2="16.4134306%" y2="18.7038894%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#5C94E9" offset="0%"></stop>
+            <stop stop-color="#447DD8" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-3351.000000, -2057.000000)">
+            <g id="0083_S_acronis_instant_restore" transform="translate(3351.000000, 2057.000000)">
+                <circle id="Oval-5-Copy" fill="url(#linearGradient-1)" opacity="0.4" cx="32" cy="18.5" r="15"></circle>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-2)" transform="translate(31.985281, 17.985281) scale(-1, -1) translate(-31.985281, -17.985281) " points="30.9852814 29.4705627 30.9852814 19.9852814 25 19.9852814 32.9852814 6.5 32.9852814 15.9852814 38.9705627 15.9852814"></polygon>
+                <path d="M15,19 C21.627417,19 27,24.372583 27,31 C27,37.627417 21.627417,43 15,43 C8.372583,43 3,37.627417 3,31 C3,28.6902837 3.65254703,26.5329779 4.78333887,24.7023849 L8.04980164,27.0355726 C7.38177772,28.2041918 7,29.5575114 7,31 C7,35.418278 10.581722,39 15,39 C19.418278,39 23,35.418278 23,31 C23,26.581722 19.418278,23 15,23 L15,26 L8,21 L15,16 L15,19 Z" id="Combined-Shape-Copy-51" fill="url(#linearGradient-3)" opacity="0.6"></path>
+                <path d="M26.8931608,32.6082505 C25.4790096,32.0962608 24.1637873,31.3777012 22.9839445,30.4890221 C22.7830548,27.3020202 20.7161171,24.6214985 17.8633363,23.5276619 C17.3753258,22.1555694 17.0814101,20.6914634 17.0146248,19.1683798 C22.6828542,20.126555 27,25.0591158 27,31 C27,31.5453448 26.9636222,32.082193 26.8931608,32.6082505 Z" id="Combined-Shape" fill="url(#linearGradient-4)"></path>
+            </g>
+        </g>
+    </g>
+</svg>

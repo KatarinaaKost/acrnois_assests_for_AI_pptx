@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0058_S_cold_storage</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="8.12406994%" y1="116.234189%" x2="81.1755952%" y2="9.9702381%" id="linearGradient-3">
+            <stop stop-color="#72B2100" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="283.569513%" y1="0%" x2="19.5276689%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-2322.000000, -1862.000000)">
+            <g id="0058_S_cold_storage" transform="translate(2322.000000, 1862.000000)">
+                <rect id="Rectangle-6" fill="url(#linearGradient-1)" opacity="0.45" x="4" y="22" width="31" height="19"></rect>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-2)" opacity="0.6" points="15.5023193 16 4 16 4 22 35 22 35 19 18.5 19"></polygon>
+                <polygon id="Combined-Shape" fill="url(#linearGradient-3)" opacity="0.45" points="34.9952786 15.0116504 34.9952786 12.8795995 39.5026365 8.37224159 37.382559 6.25216409 34.9952786 8.63944449 34.9952786 6.00231056 31.9970362 6.00231056 31.9970362 8.6440629 29.6051374 6.25216409 27.4850599 8.37224159 31.9970362 12.8842179 31.9970362 14.9947284 29.8772889 14.9947284 25.369931 10.4873705 23.2498535 12.607448 25.6371339 14.9947284 23 14.9947284 23 17.9929707 25.6417523 17.9929707 23.2498535 20.3848695 25.369931 22.504947 29.8819073 17.9929707 32.0047214 17.9929707 32.0047214 20.1250217 27.4973635 24.6323795 29.617441 26.752457 32.0047214 24.3651766 32.0047214 27.0023106 35.0029638 27.0023106 35.0029638 24.3605582 37.3948626 26.752457 39.5149401 24.6323795 35.0029638 20.1204032 35.0029638 18.0098927 37.1227111 18.0098927 41.630069 22.5172506 43.7501465 20.3971731 41.3628661 18.0098927 44 18.0098927 44 15.0116504 41.3582477 15.0116504 43.7501465 12.6197516 41.630069 10.4996741 37.1180927 15.0116504"></polygon>
+                <polygon id="Path" fill="url(#linearGradient-4)" points="35 27.0023106 32.0047214 27.0023106 32.0047214 24.3651766 29.617441 26.752457 27.4973635 24.6323795 32.0047214 20.1250217 32.0047214 19 35 19"></polygon>
+                <polygon id="Path" fill="url(#linearGradient-4)" points="28.8748781 19 25.369931 22.504947 23.2498535 20.3848695 24.6347231 19"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>0134_S_innovate_with_new_cyber_protection_solution</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="86.038644%" y2="79.2751736%" id="linearGradient-1">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="100%" x2="100%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#6D9CDF" offset="0%"></stop>
+            <stop stop-color="#94BEF8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="86.7419906%" y1="37.7530634%" x2="25.0337737%" y2="66.8098681%" id="linearGradient-3">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="97.841109%" y1="2.18250865%" x2="5.32247629%" y2="61.8938526%" id="linearGradient-4">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="92.2696857%" y1="14.6243511%" x2="-20.1953125%" y2="117.041016%" id="linearGradient-5">
+            <stop stop-color="#70B1FF" offset="0%"></stop>
+            <stop stop-color="#005CCD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-34.8429362%" y1="135.343424%" x2="133.748372%" y2="-33.8948568%" id="linearGradient-6">
+            <stop stop-color="#295296" offset="0%"></stop>
+            <stop stop-color="#3E78D3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="0002_i_icon_set" transform="translate(-5922.000000, -294.000000)">
+            <g id="0134_S_innovate_with_new_cyber_protection_solution" transform="translate(5922.000000, 294.000000)">
+                <path d="M34.5079137,36.9932168 L24,46 L13.4920863,36.9932168 C11.2756273,35.0933948 10,32.3198996 10,29.4006508 L10,9 L38,9 L38,29.4006508 C38,32.3198996 36.7243727,35.0933948 34.5079137,36.9932168 Z" id="Combined-Shape" fill="url(#linearGradient-1)" opacity="0.350000024"></path>
+                <path d="M24,46 L24,9 L38,9 L38,29.4006508 C38,32.3198996 36.7243727,35.0933948 34.5079137,36.9932168 L24,46 Z" id="Combined-Shape" fill="url(#linearGradient-2)"></path>
+                <path d="M18.803209,9 C13.812301,6.45309351 9.58146543,5.89162264 7.73654403,7.73654403 C4.53918711,10.933901 8.56941053,21.2973326 17.636039,30.363961 C26.7026674,39.4305895 37.066099,43.4608129 40.263456,40.263456 C42.3293746,38.1975374 41.3778639,33.1398674 38,27.3733325 L38,20.2474095 C44.9959343,29.2755973 47.5725604,38.6112058 43.0918831,43.0918831 C37.6977056,48.4860606 25.267198,43.6519743 14.8076118,33.1923882 C4.3480257,22.732802 -0.48606059,10.3022944 4.90811691,4.90811691 C9.16838888,0.647844932 17.8177095,2.76765267 26.4186788,9 L18.803209,9 Z" id="Combined-Shape" fill="url(#linearGradient-3)" fill-rule="nonzero" opacity="0.399999976"></path>
+                <path d="M38,20.6266675 C41.3778639,14.8601326 42.3293746,9.80246263 40.263456,7.73654403 C37.066099,4.53918711 26.7026674,8.56941053 17.636039,17.636039 C8.56941053,26.7026674 4.53918711,37.066099 7.73654403,40.263456 C9.33944951,41.8663614 12.74336,41.6528041 16.8820024,39.8988592 L20.2306163,42.7690997 C13.8895956,45.8846065 8.13771667,46.3214829 4.90811691,43.0918831 C-0.48606059,37.6977056 4.3480257,25.267198 14.8076118,14.8076118 C25.267198,4.3480257 37.6977056,-0.48606059 43.0918831,4.90811691 C47.5725604,9.38879422 44.9959343,18.7244027 38,27.7525905 L38,20.6266675 Z" id="Combined-Shape" fill="url(#linearGradient-4)" fill-rule="nonzero" opacity="0.379999995"></path>
+                <circle id="Oval-30" fill="url(#linearGradient-5)" opacity="0.550000012" cx="42.5" cy="41.5" r="3.5"></circle>
+                <circle id="Oval-30-Copy" fill="url(#linearGradient-5)" opacity="0.550000012" cx="42" cy="5" r="4"></circle>
+                <circle id="Oval-8-Copy-11" fill="url(#linearGradient-6)" cx="5" cy="13" r="3"></circle>
+            </g>
+        </g>
+    </g>
+</svg>
